@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="210" viewBox="0 0 1120 210" role="img" aria-label="TypeScript, JavaScript, React, Next.js, PHP, MySQL, HTML, CSS">
+<title>TypeScript, JavaScript, React, Next.js, PHP, MySQL, HTML, CSS</title>
+<rect x="5" y="5" width="267" height="92" rx="10" fill="#fae7f1" stroke="#e9bad3" stroke-width="1"/>
+<rect x="19" y="22" width="58" height="58" rx="11" fill="#f3c9df" />
+<g transform="translate(32 35)">
+<rect x="0" y="0" width="31" height="31" rx="5" fill="#a02a67" />
+<text x="26" y="23" font-size="16" fill="#fff2f9" font-weight="700" font-family="Segoe UI,Arial,sans-serif" text-anchor="end">TS</text>
+</g>
+<text x="93" y="47" font-size="20" fill="#70234c" font-weight="650" font-family="Segoe UI,Arial,sans-serif" >TypeScript</text>
+<text x="94" y="68" font-size="10" fill="#ac5481" font-weight="600" font-family="Segoe UI,Arial,sans-serif" letter-spacing="1.5">LANGUAGE</text>
+<rect x="285" y="5" width="267" height="92" rx="10" fill="#fae7f1" stroke="#e9bad3" stroke-width="1"/>
+<rect x="299" y="22" width="58" height="58" rx="11" fill="#f3c9df" />
+<g transform="translate(312 35)">
+<rect x="0" y="0" width="31" height="31" rx="5" fill="#a02a67" />
+<text x="26" y="23" font-size="16" fill="#fff2f9" font-weight="700" font-family="Segoe UI,Arial,sans-serif" text-anchor="end">JS</text>
+</g>
+<text x="373" y="47" font-size="20" fill="#70234c" font-weight="650" font-family="Segoe UI,Arial,sans-serif" >JavaScript</text>
+<text x="374" y="68" font-size="10" fill="#ac5481" font-weight="600" font-family="Segoe UI,Arial,sans-serif" letter-spacing="1.5">LANGUAGE</text>
+<rect x="565" y="5" width="267" height="92" rx="10" fill="#fae7f1" stroke="#e9bad3" stroke-width="1"/>
+<rect x="579" y="22" width="58" height="58" rx="11" fill="#f3c9df" />
+<g transform="translate(592 35)">
+<ellipse cx="16" cy="16" rx="17" ry="6.2" fill="none" stroke="#b12c75" stroke-width="1.8" transform="rotate(0 16 16)"/>
+<ellipse cx="16" cy="16" rx="17" ry="6.2" fill="none" stroke="#b12c75" stroke-width="1.8" transform="rotate(60 16 16)"/>
+<ellipse cx="16" cy="16" rx="17" ry="6.2" fill="none" stroke="#b12c75" stroke-width="1.8" transform="rotate(120 16 16)"/>
+<circle cx="16" cy="16" r="3.2" fill="#b12c75"/>
+</g>
+<text x="653" y="47" font-size="20" fill="#70234c" font-weight="650" font-family="Segoe UI,Arial,sans-serif" >React</text>
+<text x="654" y="68" font-size="10" fill="#ac5481" font-weight="600" font-family="Segoe UI,Arial,sans-serif" letter-spacing="1.5">INTERFACE</text>
+<rect x="845" y="5" width="267" height="92" rx="10" fill="#fae7f1" stroke="#e9bad3" stroke-width="1"/>
+<rect x="859" y="22" width="58" height="58" rx="11" fill="#f3c9df" />
+<g transform="translate(872 35)">
+<circle cx="16" cy="16" r="16" fill="#a02a67"/>
+<path d="M9 24V8h3l11 16h-4L12 13v11Zm13-16h2v11h-2Z" fill="#fff2f9" />
+</g>
+<text x="933" y="47" font-size="20" fill="#70234c" font-weight="650" font-family="Segoe UI,Arial,sans-serif" >Next.js</text>
+<text x="934" y="68" font-size="10" fill="#ac5481" font-weight="600" font-family="Segoe UI,Arial,sans-serif" letter-spacing="1.5">FRAMEWORK</text>
+<rect x="5" y="110" width="267" height="92" rx="10" fill="#fae7f1" stroke="#e9bad3" stroke-width="1"/>
+<rect x="19" y="127" width="58" height="58" rx="11" fill="#f3c9df" />
+<g transform="translate(32 140)">
+<ellipse cx="16" cy="16" rx="18" ry="12" fill="#a02a67"/>
+<text x="16" y="20" font-size="13" fill="#fff2f9" font-weight="700" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" font-style="italic">php</text>
+</g>
+<text x="93" y="152" font-size="20" fill="#70234c" font-weight="650" font-family="Segoe UI,Arial,sans-serif" >PHP</text>
+<text x="94" y="173" font-size="10" fill="#ac5481" font-weight="600" font-family="Segoe UI,Arial,sans-serif" letter-spacing="1.5">BACKEND</text>
+<rect x="285" y="110" width="267" height="92" rx="10" fill="#fae7f1" stroke="#e9bad3" stroke-width="1"/>
+<rect x="299" y="127" width="58" height="58" rx="11" fill="#f3c9df" />
+<g transform="translate(312 140)">
+<path d="M2 7h28v18c0 7-28 7-28 0Z" fill="#a02a67" />
+<ellipse cx="16" cy="7" rx="14" ry="5" fill="#f5b8d6" stroke="#a02a67" stroke-width="2"/>
+<path d="M3 15q13 8 26 0M3 22q13 8 26 0" fill="none" stroke="#f5b8d6" stroke-width="1.5"/>
+</g>
+<text x="373" y="152" font-size="20" fill="#70234c" font-weight="650" font-family="Segoe UI,Arial,sans-serif" >MySQL</text>
+<text x="374" y="173" font-size="10" fill="#ac5481" font-weight="600" font-family="Segoe UI,Arial,sans-serif" letter-spacing="1.5">DATABASE</text>
+<rect x="565" y="110" width="267" height="92" rx="10" fill="#fae7f1" stroke="#e9bad3" stroke-width="1"/>
+<rect x="579" y="127" width="58" height="58" rx="11" fill="#f3c9df" />
+<g transform="translate(592 140)">
+<path d="M3 2h27l-3 25-10 4-11-4Z" fill="#a02a67" />
+<text x="17" y="23" font-size="23" fill="#ffe9f4" font-weight="700" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">5</text>
+</g>
+<text x="653" y="152" font-size="20" fill="#70234c" font-weight="650" font-family="Segoe UI,Arial,sans-serif" >HTML</text>
+<text x="654" y="173" font-size="10" fill="#ac5481" font-weight="600" font-family="Segoe UI,Arial,sans-serif" letter-spacing="1.5">MARKUP</text>
+<rect x="845" y="110" width="267" height="92" rx="10" fill="#fae7f1" stroke="#e9bad3" stroke-width="1"/>
+<rect x="859" y="127" width="58" height="58" rx="11" fill="#f3c9df" />
+<g transform="translate(872 140)">
+<path d="M3 2h27l-3 25-10 4-11-4Z" fill="#a02a67" />
+<text x="17" y="23" font-size="23" fill="#ffe9f4" font-weight="700" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">3</text>
+</g>
+<text x="933" y="152" font-size="20" fill="#70234c" font-weight="650" font-family="Segoe UI,Arial,sans-serif" >CSS</text>
+<text x="934" y="173" font-size="10" fill="#ac5481" font-weight="600" font-family="Segoe UI,Arial,sans-serif" letter-spacing="1.5">STYLING</text>
+</svg>

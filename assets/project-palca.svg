@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="310" viewBox="0 0 560 310" role="img" aria-label="Palca Journal — Photo Journal">
+<title>Palca Journal — Photo Journal</title>
+<defs><linearGradient id="p" x2="1" y2="1"><stop stop-color="#4a1d3b"/><stop offset="1" stop-color="#8c3564"/></linearGradient><clipPath id="c"><rect x="1" y="1" width="558" height="308" rx="12"/></clipPath></defs>
+<g clip-path="url(#c)">
+<rect x="0" y="0" width="560" height="310" rx="0" fill="url(#p)" />
+<path d="M36 95.75h1.7v3.4h3.4v1.7h-3.4v3.4h-1.7v-3.4h-3.4v-1.7h3.4Z" fill="#e494bd" />
+<path d="M487 61.75h1.7v3.4h3.4v1.7h-3.4v3.4h-1.7v-3.4h-3.4v-1.7h3.4Z" fill="#e494bd" />
+<path d="M448 148.75h1.7v3.4h3.4v1.7h-3.4v3.4h-1.7v-3.4h-3.4v-1.7h3.4Z" fill="#e494bd" />
+<path d="M82 177.75h1.7v3.4h3.4v1.7h-3.4v3.4h-1.7v-3.4h-3.4v-1.7h3.4Z" fill="#e494bd" />
+<path d="M502 202.75h1.7v3.4h3.4v1.7h-3.4v3.4h-1.7v-3.4h-3.4v-1.7h3.4Z" fill="#e494bd" />
+<rect x="23" y="20" width="162" height="27" rx="4" fill="#a64a7a" />
+<text x="36" y="38" font-size="11" fill="#ffe7f3" font-weight="600" font-family="Consolas,monospace" letter-spacing="1">01 / PHOTO JOURNAL</text>
+<g transform="translate(390 173) scale(1.3)" shape-rendering="crispEdges">
+<path d="M0 18h12v-8h12V2h20v8h18v8h16v8H0Z" fill="#aa5380" />
+<path d="M12 10h12V2h20v8h18v8H44v-5H24v5H12Z" fill="#c979a3" />
+<rect x="0" y="26" width="78" height="3" rx="0" fill="#aa5380" />
+</g>
+<g transform="translate(-22 210) scale(1.6)" shape-rendering="crispEdges">
+<path d="M0 18h12v-8h12V2h20v8h18v8h16v8H0Z" fill="#8d3863" />
+<path d="M12 10h12V2h20v8h18v8H44v-5H24v5H12Z" fill="#b85d8a" />
+<rect x="0" y="26" width="78" height="3" rx="0" fill="#8d3863" />
+</g>
+<g shape-rendering="crispEdges">
+<path d="M174 72h200v8h8v150h-8v8H166V80h8Z" fill="#d685af" />
+<rect x="177" y="82" width="195" height="145" rx="0" fill="#fff0f6" />
+<rect x="177" y="82" width="195" height="32" rx="0" fill="#ed88b9" />
+<rect x="202" y="69" width="8" height="23" rx="0" fill="#79294f" />
+<rect x="204" y="72" width="3" height="13" rx="0" fill="#ffcee3" />
+<rect x="338" y="69" width="8" height="23" rx="0" fill="#79294f" />
+<rect x="340" y="72" width="3" height="13" rx="0" fill="#ffcee3" />
+<rect x="191" y="128" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="224" y="128" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="257" y="128" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="290" y="128" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="323" y="128" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="191" y="156" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="224" y="156" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="257" y="156" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="290" y="156" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="323" y="156" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="191" y="184" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="224" y="184" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="257" y="184" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="290" y="184" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="323" y="184" width="23" height="17" rx="0" fill="#f5cada" />
+<rect x="257" y="156" width="23" height="17" rx="0" fill="#dc408e" />
+<path d="M264 160h3v2h3v-2h3v5h-3v3h-3v-3h-3Z" fill="#fff0f7" />
+<path d="M102 133h86v7h6v89H96v-89h6Z" fill="#f8d5e7" />
+<rect x="106" y="143" width="78" height="63" rx="0" fill="#c86597" />
+<rect x="156" y="151" width="11" height="11" rx="0" fill="#ffe1ab" />
+<path d="M106 197l18-29 22 23 12-14 26 24v5h-78Z" fill="#83365f" />
+<path d="M106 197l18-29 14 15h-10l-8 12Z" fill="#ecb0ce" />
+<rect x="357" y="169" width="46" height="57" rx="0" fill="#f6b4d4" />
+<rect x="366" y="183" width="28" height="3" rx="0" fill="#c36695" />
+<rect x="366" y="193" width="28" height="3" rx="0" fill="#c36695" />
+<rect x="366" y="203" width="19" height="3" rx="0" fill="#c36695" />
+</g>
+<rect x="0" y="240" width="560" height="70" rx="0" fill="#42172f" />
+<text x="27" y="272" font-size="24" fill="#ffe9f4" font-weight="650" font-family="Segoe UI,Arial,sans-serif" >Palca Journal</text>
+<text x="27" y="294" font-size="10" fill="#e39ebf" font-weight="500" font-family="Segoe UI,Arial,sans-serif" letter-spacing="1.7">LITTLE MOMENTS, KEPT CLOSE</text>
+<text x="520" y="279" font-size="30" fill="#f793c5" font-weight="400" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">↗</text>
+</g>
+<rect x="1" y="1" width="558" height="308" rx="12" fill="none" stroke="#bf6b98" stroke-width="2"/>
+</svg>
