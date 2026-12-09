@@ -1,7 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="148" height="36" viewBox="0 0 148 36" role="img" aria-label="Repositories">
 <title>Repositories</title>
+<style>
+  .arrow { animation: glide 2.6s ease-in-out infinite; }
+  @keyframes glide { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .arrow { animation: none; } }
+</style>
 <rect x="0.5" y="0.5" width="147" height="35" rx="5" fill="#0b0d12" stroke="#262c35" stroke-width="1"/>
 <path d="M17 9h12v4H17zM13 12h3v12h-3zM17 24h13v3H17zM26 12h3v10h-3zM20 13h3v4h4v3h-4v4h-3v-4h-4v-3h4Z" fill="#ff2e4d" />
 <text x="41" y="23" font-size="12" fill="#edf0f5" font-weight="600" font-family="Segoe UI,Arial,sans-serif" >Repositories</text>
-<text x="133" y="23" font-size="12" fill="#ff2e4d" font-weight="600" font-family="Segoe UI,Arial,sans-serif" >↗</text>
+<text x="133" y="23" font-size="12" fill="#ff2e4d" font-weight="600" font-family="Segoe UI,Arial,sans-serif" class="arrow">↗</text>
 </svg>

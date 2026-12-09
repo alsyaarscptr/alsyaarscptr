@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/cyber-banner.jpg" alt="Crimson Cyber personnel file for AlsyaArscPtr — Information Technology student at Ar-Raniry State Islamic University" width="100%" />
+  <img src="./assets/cyber-banner.svg" alt="Crimson Cyber personnel file for AlsyaArscPtr — Information Technology student at Ar-Raniry State Islamic University" width="100%" />
 </p>
 
 <p align="center">
@@ -89,7 +89,7 @@ PintoKria was built as a group project; credit belongs to the whole team.
 </details>
 
 <p align="center">
-  <img src="./assets/cyber-surveillance.jpg" alt="Recovered safehouse surveillance still — subject partially visible in a dim room" width="100%" />
+  <img src="./assets/cyber-surveillance.svg" alt="Recovered safehouse surveillance still — subject partially visible in a dim room" width="100%" />
 </p>
 
 ## ▮ SECURE CHANNEL

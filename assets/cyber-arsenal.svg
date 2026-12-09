@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1390" height="400" viewBox="0 0 1390 400" role="img" aria-label="Tech arsenal: TypeScript, JavaScript, React, Next.js, PHP, MySQL, HTML, CSS">
 <title>Tech arsenal: TypeScript, JavaScript, React, Next.js, PHP, MySQL, HTML, CSS</title>
+<style>
+  .equip { animation: equip 3.8s ease-in-out infinite; }
+  .led { animation: led 1.8s steps(1, end) infinite; }
+  @keyframes equip { 0%, 42%, 100% { opacity: 1; } 50%, 92% { opacity: .35; } }
+  @keyframes led { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+  @media (prefers-reduced-motion: reduce) { .equip, .led { animation: none; } }
+</style>
 <rect x="0" y="0" width="1390" height="400" rx="0" fill="#07080b" />
 <rect x="0" y="0" width="1" height="400" rx="0" fill="#0d0f14" />
 <rect x="40" y="0" width="1" height="400" rx="0" fill="#0d0f14" />
@@ -54,7 +61,7 @@
 <rect x="40" y="88" width="315" height="128" rx="3" fill="#0b0d12" stroke="#262c35" stroke-width="1"/>
 <rect x="40" y="88" width="315" height="22" rx="0" fill="#0e1016" />
 <text x="50" y="103" font-size="8.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">MODULE 01</text>
-<text x="345" y="103" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">EQUIPPED</text>
+<text x="345" y="103" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1" class="equip">EQUIPPED</text>
 <path d="M49 88H40V97" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M346 88H355V97" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M49 216H40V207" fill="none" stroke="#b0112a" stroke-width="1.5"/>
@@ -66,12 +73,12 @@
 <text x="126" y="158" font-size="17" fill="#edf0f5" font-weight="600" font-family="Segoe UI,Arial,sans-serif" >TypeScript</text>
 <text x="127" y="178" font-size="9" fill="#9098a6" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">LANGUAGE</text>
 <rect x="126" y="194" width="4" height="4" rx="0" fill="#3a414d" />
-<rect x="132" y="194" width="4" height="4" rx="0" fill="#b0112a" />
+<rect class="led" x="132" y="194" width="4" height="4" fill="#b0112a"/>
 <rect x="138" y="194" width="4" height="4" rx="0" fill="#3a414d" />
 <rect x="375" y="88" width="315" height="128" rx="3" fill="#0b0d12" stroke="#262c35" stroke-width="1"/>
 <rect x="375" y="88" width="315" height="22" rx="0" fill="#0e1016" />
 <text x="385" y="103" font-size="8.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">MODULE 02</text>
-<text x="680" y="103" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">EQUIPPED</text>
+<text x="680" y="103" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1" class="equip">EQUIPPED</text>
 <path d="M384 88H375V97" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M681 88H690V97" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M384 216H375V207" fill="none" stroke="#b0112a" stroke-width="1.5"/>
@@ -83,12 +90,12 @@
 <text x="461" y="158" font-size="17" fill="#edf0f5" font-weight="600" font-family="Segoe UI,Arial,sans-serif" >JavaScript</text>
 <text x="462" y="178" font-size="9" fill="#9098a6" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">LANGUAGE</text>
 <rect x="461" y="194" width="4" height="4" rx="0" fill="#3a414d" />
-<rect x="467" y="194" width="4" height="4" rx="0" fill="#b0112a" />
+<rect class="led" x="467" y="194" width="4" height="4" fill="#b0112a"/>
 <rect x="473" y="194" width="4" height="4" rx="0" fill="#3a414d" />
 <rect x="710" y="88" width="315" height="128" rx="3" fill="#0b0d12" stroke="#262c35" stroke-width="1"/>
 <rect x="710" y="88" width="315" height="22" rx="0" fill="#0e1016" />
 <text x="720" y="103" font-size="8.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">MODULE 03</text>
-<text x="1015" y="103" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">EQUIPPED</text>
+<text x="1015" y="103" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1" class="equip">EQUIPPED</text>
 <path d="M719 88H710V97" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M1016 88H1025V97" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M719 216H710V207" fill="none" stroke="#b0112a" stroke-width="1.5"/>
@@ -102,12 +109,12 @@
 <text x="796" y="158" font-size="17" fill="#edf0f5" font-weight="600" font-family="Segoe UI,Arial,sans-serif" >React</text>
 <text x="797" y="178" font-size="9" fill="#9098a6" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">INTERFACE</text>
 <rect x="796" y="194" width="4" height="4" rx="0" fill="#3a414d" />
-<rect x="802" y="194" width="4" height="4" rx="0" fill="#b0112a" />
+<rect class="led" x="802" y="194" width="4" height="4" fill="#b0112a"/>
 <rect x="808" y="194" width="4" height="4" rx="0" fill="#3a414d" />
 <rect x="1045" y="88" width="315" height="128" rx="3" fill="#0b0d12" stroke="#262c35" stroke-width="1"/>
 <rect x="1045" y="88" width="315" height="22" rx="0" fill="#0e1016" />
 <text x="1055" y="103" font-size="8.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">MODULE 04</text>
-<text x="1350" y="103" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">EQUIPPED</text>
+<text x="1350" y="103" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1" class="equip">EQUIPPED</text>
 <path d="M1054 88H1045V97" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M1351 88H1360V97" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M1054 216H1045V207" fill="none" stroke="#b0112a" stroke-width="1.5"/>
@@ -119,12 +126,12 @@
 <text x="1131" y="158" font-size="17" fill="#edf0f5" font-weight="600" font-family="Segoe UI,Arial,sans-serif" >Next.js</text>
 <text x="1132" y="178" font-size="9" fill="#9098a6" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">FRAMEWORK</text>
 <rect x="1131" y="194" width="4" height="4" rx="0" fill="#3a414d" />
-<rect x="1137" y="194" width="4" height="4" rx="0" fill="#b0112a" />
+<rect class="led" x="1137" y="194" width="4" height="4" fill="#b0112a"/>
 <rect x="1143" y="194" width="4" height="4" rx="0" fill="#3a414d" />
 <rect x="40" y="230" width="315" height="128" rx="3" fill="#0b0d12" stroke="#262c35" stroke-width="1"/>
 <rect x="40" y="230" width="315" height="22" rx="0" fill="#0e1016" />
 <text x="50" y="245" font-size="8.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">MODULE 05</text>
-<text x="345" y="245" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">EQUIPPED</text>
+<text x="345" y="245" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1" class="equip">EQUIPPED</text>
 <path d="M49 230H40V239" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M346 230H355V239" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M49 358H40V349" fill="none" stroke="#b0112a" stroke-width="1.5"/>
@@ -136,12 +143,12 @@
 <text x="126" y="300" font-size="17" fill="#edf0f5" font-weight="600" font-family="Segoe UI,Arial,sans-serif" >PHP</text>
 <text x="127" y="320" font-size="9" fill="#9098a6" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">BACKEND</text>
 <rect x="126" y="336" width="4" height="4" rx="0" fill="#3a414d" />
-<rect x="132" y="336" width="4" height="4" rx="0" fill="#b0112a" />
+<rect class="led" x="132" y="336" width="4" height="4" fill="#b0112a"/>
 <rect x="138" y="336" width="4" height="4" rx="0" fill="#3a414d" />
 <rect x="375" y="230" width="315" height="128" rx="3" fill="#0b0d12" stroke="#262c35" stroke-width="1"/>
 <rect x="375" y="230" width="315" height="22" rx="0" fill="#0e1016" />
 <text x="385" y="245" font-size="8.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">MODULE 06</text>
-<text x="680" y="245" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">EQUIPPED</text>
+<text x="680" y="245" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1" class="equip">EQUIPPED</text>
 <path d="M384 230H375V239" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M681 230H690V239" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M384 358H375V349" fill="none" stroke="#b0112a" stroke-width="1.5"/>
@@ -154,12 +161,12 @@
 <text x="461" y="300" font-size="17" fill="#edf0f5" font-weight="600" font-family="Segoe UI,Arial,sans-serif" >MySQL</text>
 <text x="462" y="320" font-size="9" fill="#9098a6" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">DATABASE</text>
 <rect x="461" y="336" width="4" height="4" rx="0" fill="#3a414d" />
-<rect x="467" y="336" width="4" height="4" rx="0" fill="#b0112a" />
+<rect class="led" x="467" y="336" width="4" height="4" fill="#b0112a"/>
 <rect x="473" y="336" width="4" height="4" rx="0" fill="#3a414d" />
 <rect x="710" y="230" width="315" height="128" rx="3" fill="#0b0d12" stroke="#262c35" stroke-width="1"/>
 <rect x="710" y="230" width="315" height="22" rx="0" fill="#0e1016" />
 <text x="720" y="245" font-size="8.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">MODULE 07</text>
-<text x="1015" y="245" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">EQUIPPED</text>
+<text x="1015" y="245" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1" class="equip">EQUIPPED</text>
 <path d="M719 230H710V239" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M1016 230H1025V239" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M719 358H710V349" fill="none" stroke="#b0112a" stroke-width="1.5"/>
@@ -171,12 +178,12 @@
 <text x="796" y="300" font-size="17" fill="#edf0f5" font-weight="600" font-family="Segoe UI,Arial,sans-serif" >HTML</text>
 <text x="797" y="320" font-size="9" fill="#9098a6" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">MARKUP</text>
 <rect x="796" y="336" width="4" height="4" rx="0" fill="#3a414d" />
-<rect x="802" y="336" width="4" height="4" rx="0" fill="#b0112a" />
+<rect class="led" x="802" y="336" width="4" height="4" fill="#b0112a"/>
 <rect x="808" y="336" width="4" height="4" rx="0" fill="#3a414d" />
 <rect x="1045" y="230" width="315" height="128" rx="3" fill="#0b0d12" stroke="#262c35" stroke-width="1"/>
 <rect x="1045" y="230" width="315" height="22" rx="0" fill="#0e1016" />
 <text x="1055" y="245" font-size="8.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">MODULE 08</text>
-<text x="1350" y="245" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">EQUIPPED</text>
+<text x="1350" y="245" font-size="8" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1" class="equip">EQUIPPED</text>
 <path d="M1054 230H1045V239" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M1351 230H1360V239" fill="none" stroke="#b0112a" stroke-width="1.5"/>
 <path d="M1054 358H1045V349" fill="none" stroke="#b0112a" stroke-width="1.5"/>
@@ -188,7 +195,7 @@
 <text x="1131" y="300" font-size="17" fill="#edf0f5" font-weight="600" font-family="Segoe UI,Arial,sans-serif" >CSS</text>
 <text x="1132" y="320" font-size="9" fill="#9098a6" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">STYLING</text>
 <rect x="1131" y="336" width="4" height="4" rx="0" fill="#3a414d" />
-<rect x="1137" y="336" width="4" height="4" rx="0" fill="#b0112a" />
+<rect class="led" x="1137" y="336" width="4" height="4" fill="#b0112a"/>
 <rect x="1143" y="336" width="4" height="4" rx="0" fill="#3a414d" />
 <rect x="40" y="368" width="2" height="14" rx="0" fill="#59616e" />
 <rect x="43" y="368" width="1" height="14" rx="0" fill="#9098a6" />
@@ -241,5 +248,5 @@
 <rect x="203" y="368" width="1" height="14" rx="0" fill="#59616e" />
 <rect x="206" y="368" width="2" height="14" rx="0" fill="#59616e" />
 <text x="226" y="380" font-size="9" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">INVENTORY // VERIFIED</text>
-<text x="1350" y="380" font-size="9" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">EQUIPMENT CHECK: PASS</text>
+<text x="1350" y="380" font-size="9" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1" class="equip">EQUIPMENT CHECK: PASS</text>
 </svg>

@@ -1,8 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="120" height="36" viewBox="0 0 120 36" role="img" aria-label="LinkedIn">
 <title>LinkedIn</title>
+<style>
+  .arrow { animation: glide 2.6s ease-in-out infinite; }
+  @keyframes glide { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .arrow { animation: none; } }
+</style>
 <rect x="0.5" y="0.5" width="119" height="35" rx="5" fill="#0b0d12" stroke="#262c35" stroke-width="1"/>
 <rect x="13" y="8" width="19" height="19" rx="3" fill="#ff2e4d" />
 <text x="16.5" y="22.5" font-size="15" fill="#0b0d12" font-weight="700" font-family="Segoe UI,Arial,sans-serif" >in</text>
 <text x="41" y="23" font-size="12" fill="#edf0f5" font-weight="600" font-family="Segoe UI,Arial,sans-serif" >LinkedIn</text>
-<text x="105" y="23" font-size="12" fill="#ff2e4d" font-weight="600" font-family="Segoe UI,Arial,sans-serif" >↗</text>
+<text x="105" y="23" font-size="12" fill="#ff2e4d" font-weight="600" font-family="Segoe UI,Arial,sans-serif" class="arrow">↗</text>
 </svg>
