@@ -1,5 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="44" viewBox="0 0 1200 44" role="img" aria-label="Reticle and butterfly divider">
 <title>Reticle and butterfly divider</title>
+<style>
+  .spin { animation: spin 24s linear infinite; transform-box: fill-box; transform-origin: center; }
+  .bfly { animation: float 5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+  .bfly.late { animation-delay: -2.5s; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes float { 0%, 100% { opacity: .55; transform: scale(.92); } 50% { opacity: 1; transform: scale(1.08); } }
+  @media (prefers-reduced-motion: reduce) { .spin, .bfly { animation: none; } }
+</style>
 <rect x="40" y="21" width="1" height="1" rx="0" fill="#3a414d" />
 <rect x="41" y="21" width="1" height="1" rx="0" fill="#3a414d" />
 <rect x="42" y="21" width="1" height="1" rx="0" fill="#3a414d" />
@@ -960,20 +968,26 @@
 <rect x="1157" y="21" width="1" height="1" rx="0" fill="#3a414d" />
 <rect x="1158" y="21" width="1" height="1" rx="0" fill="#3a414d" />
 <rect x="1159" y="21" width="1" height="1" rx="0" fill="#3a414d" />
+<g class="spin">
 <circle cx="600" cy="22" r="12" fill="none" stroke="#ff2e4d" stroke-width="1.4"/>
 <path d="M600 15L600 3" fill="none" stroke="#ff2e4d" stroke-width="1.4"/>
 <path d="M600 29L600 41" fill="none" stroke="#ff2e4d" stroke-width="1.4"/>
 <path d="M593 22L581 22" fill="none" stroke="#ff2e4d" stroke-width="1.4"/>
 <path d="M607 22L619 22" fill="none" stroke="#ff2e4d" stroke-width="1.4"/>
+</g>
+<g class="bfly">
 <g transform="translate(300 22) scale(0.75)">
 <path d="M0 0C-8 -11 -20 -10 -17 0C-20 10 -8 11 0 0Z" fill="#b0112a" />
 <path d="M0 0C8 -11 20 -10 17 0C20 10 8 11 0 0Z" fill="#b0112a" />
 <rect x="-0.9" y="-13" width="1.8" height="26" rx="0" fill="#b0112a" />
 </g>
+</g>
+<g class="bfly late">
 <g transform="translate(900 22) scale(0.75)">
 <path d="M0 0C-8 -11 -20 -10 -17 0C-20 10 -8 11 0 0Z" fill="#b0112a" />
 <path d="M0 0C8 -11 20 -10 17 0C20 10 8 11 0 0Z" fill="#b0112a" />
 <rect x="-0.9" y="-13" width="1.8" height="26" rx="0" fill="#b0112a" />
+</g>
 </g>
 <rect x="40" y="20" width="6" height="3" rx="0" fill="#b0112a" />
 <rect x="1154" y="20" width="6" height="3" rx="0" fill="#b0112a" />
