@@ -2,8 +2,8 @@
 <title>Crimson Cyber personnel file for AlsyaArscPtr — Information Technology student</title>
 <defs><radialGradient id="glow"><stop stop-color="#ff2e4d" stop-opacity=".20"/><stop offset="1" stop-color="#ff2e4d" stop-opacity="0"/></radialGradient><linearGradient id="fade" x1="0" x2="1"><stop stop-color="#07080b"/><stop offset="1" stop-color="#07080b" stop-opacity="0"/></linearGradient><linearGradient id="camscan" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff2e4d" stop-opacity="0"/><stop offset=".5" stop-color="#ff2e4d" stop-opacity=".35"/><stop offset="1" stop-color="#ff2e4d" stop-opacity="0"/></linearGradient><clipPath id="panel"><rect x="1046" y="84" width="306" height="376" rx="3"/></clipPath><clipPath id="nameclip"><rect class="name-clip" x="52" y="108" width="648" height="84"/></clipPath></defs>
 <style>
-  .name-clip { animation: nameType 9s steps(12, end) infinite; }
-  .name-caret { animation: nameCaret 9s steps(12, end) infinite, blink 1s steps(1, end) infinite; }
+  .name-clip { animation: nameType 3.4s steps(12, end) .4s 1 both; }
+  .name-caret { animation: nameCaret 3.4s steps(12, end) .4s 1 both, blink 1s steps(1, end) .4s infinite; }
   .cam { animation: camFlicker 5.2s steps(1, end) infinite, camJitter 5.2s steps(1, end) infinite; }
   .cam-scan { animation: camScan 4.6s linear infinite; }
   .cam-flash { animation: camFlash 5.2s steps(1, end) infinite; }
@@ -11,8 +11,8 @@
   .soft { animation: soft 4.2s ease-in-out infinite; }
   .stamp { animation: stamp 5.4s ease-in-out infinite; }
   .blink { animation: blink 1s steps(1, end) infinite; }
-  @keyframes nameType { 0%, 6% { width: 0; } 38%, 90% { width: 648px; } 96%, 100% { width: 0; } }
-  @keyframes nameCaret { 0%, 6% { transform: translateX(0); } 38%, 90% { transform: translateX(648px); } 96%, 100% { transform: translateX(0); } }
+  @keyframes nameType { from { width: 0; } to { width: 648px; } }
+  @keyframes nameCaret { from { transform: translateX(0); } to { transform: translateX(648px); } }
   @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
   @keyframes camFlicker { 0%, 52%, 60%, 100% { opacity: 1; } 54% { opacity: .35; } 56% { opacity: .8; } 58% { opacity: .45; } }
   @keyframes camJitter { 0%, 52%, 60%, 100% { transform: translateX(0); } 54% { transform: translateX(-3px); } 56% { transform: translateX(2px); } 58% { transform: translateX(-1px); } }
