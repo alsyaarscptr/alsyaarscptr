@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="430" viewBox="0 0 640 430" role="img" aria-label="Pintokria — Crimson Cyber mission file">
 <title>Pintokria — Crimson Cyber mission file</title>
-<defs><linearGradient id="mg" x2="1" y2="1"><stop stop-color="#0b0d12"/><stop offset="1" stop-color="#12060a"/></linearGradient></defs>
+<defs><linearGradient id="mg" x2="1" y2="1"><stop stop-color="#0b0d12"/><stop offset="1" stop-color="#12060a"/></linearGradient><clipPath id="artclip-pintokria"><rect x="24" y="54" width="304" height="176" rx="2"/></clipPath></defs>
 <rect x="0" y="0" width="640" height="430" rx="0" fill="url(#mg)" />
 <rect x="0" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
 <rect x="32" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
@@ -38,16 +38,118 @@
 <rect x="0" y="384" width="640" height="1" rx="0" fill="#0d0f14" />
 <rect x="0" y="416" width="640" height="1" rx="0" fill="#0d0f14" />
 <rect x="1" y="1" width="638" height="428" rx="2" fill="none" stroke="#262c35" stroke-width="1.5"/>
+<rect x="9" y="9" width="622" height="412" rx="0" fill="none" stroke="#1b2028" stroke-width="1"/>
 <path d="M23 1H1V23" fill="none" stroke="#ff2e4d" stroke-width="2"/>
 <path d="M617 1H639V23" fill="none" stroke="#ff2e4d" stroke-width="2"/>
 <path d="M23 429H1V407" fill="none" stroke="#ff2e4d" stroke-width="2"/>
 <path d="M617 429H639V407" fill="none" stroke="#ff2e4d" stroke-width="2"/>
+<rect x="6" y="44" width="14" height="372" rx="0" fill="#0b0c10" />
+<rect x="6" y="44" width="4" height="372" rx="0" fill="#b0112a" />
+<rect x="6" y="44" width="14" height="372" rx="0" fill="none" stroke="#262c35" stroke-width="1"/>
+<rect x="10" y="48" width="6" height="6" rx="0" fill="#ff2e4d" />
+<rect x="10" y="406" width="6" height="6" rx="0" fill="#ff2e4d" />
+<text transform="translate(16 402) rotate(-90)" font-size="16" fill="#ff2e4d" font-weight="700" font-family="Consolas,'Courier New',monospace" letter-spacing="2">02</text>
+<text transform="translate(16 366) rotate(-90)" font-size="5.8" fill="#b0112a" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1.2">CASE FILE · PINTOKRIA · EVIDENCE SEALED</text>
+<rect x="24" y="39" width="592" height="12" rx="0" fill="#70101f" />
+<rect x="24" y="39" width="592" height="1" rx="0" fill="#ff2e4d" />
+<rect x="24" y="50" width="592" height="1" rx="0" fill="#ff2e4d" />
+<path d="M28 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M42 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M56 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M70 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M84 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M98 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M112 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M126 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M140 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M154 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M168 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M182 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M196 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M210 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M224 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M238 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M252 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M266 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M280 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M294 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M308 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M322 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M336 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M350 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M364 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M378 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M392 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M406 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M420 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M434 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M448 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M462 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M476 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M490 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M504 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M518 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M532 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M546 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M560 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M574 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M588 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<path d="M602 51l10-12" stroke="#3a0a12" stroke-width="3" opacity=".55"/>
+<text x="30" y="47.5" font-size="5.5" fill="#ffb3bf" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing=".6">PRIORITY // FIELD ARCHIVE // CHAIN OF CUSTODY // EVIDENCE VERIFIED // PRIORITY // FIELD ARCHIVE // CHAIN OF CUSTODY // EVIDENCE VERIFIED // </text>
 <rect x="1" y="1" width="638" height="34" rx="0" fill="#0d1016" />
 <text x="18" y="23" font-size="10" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">MISSION 02 // COLLABORATIVE</text>
+<text x="320" y="23" font-size="7.5" fill="#3a414d" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="middle" letter-spacing="1">ACCESS: PUBLIC // REV 03</text>
 <text x="622" y="23" font-size="9" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">FILE: PINTOKRIA</text>
 <rect x="1" y="35" width="638" height="1" rx="0" fill="#262c35" />
+<g clip-path="url(#artclip-pintokria)"><text x="196" y="224" font-size="128" fill="#ff2e4d" opacity=".18" font-weight="700" font-family="Consolas,'Courier New',monospace" letter-spacing="8">02</text></g>
 <g fill="none" stroke="#b0112a" stroke-width="1.4" opacity=".95" shape-rendering="geometricPrecision">
 <rect x="24" y="54" width="304" height="176" rx="2" fill="none" stroke="#262c35" stroke-width="1"/>
+<path d="M40 54v5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M50 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M60 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M70 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M80 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M90 54v5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M100 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M110 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M120 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M130 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M140 54v5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M150 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M160 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M170 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M180 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M190 54v5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M200 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M210 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M220 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M230 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M240 54v5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M250 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M260 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M270 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M280 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M290 54v5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M300 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M310 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M320 54v2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 64h5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 74h2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 84h2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 94h2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 104h2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 114h5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 124h2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 134h2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 144h2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 154h2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 164h5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 174h2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 184h2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 194h2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 204h2.5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 214h5" stroke="#3a414d" stroke-width=".7"/>
+<path d="M24 224h2.5" stroke="#3a414d" stroke-width=".7"/>
 <path d="M56 104h200l-14-22H70Z" stroke="#ff2e4d" fill="#160a10"/>
 <path d="M82 84v20" stroke="#3a414d" stroke-width="1"/>
 <path d="M110 84v20" stroke="#3a414d" stroke-width="1"/>
@@ -95,17 +197,45 @@
 <rect x="112" y="200" width="1" height="9" rx="0" fill="#9098a6" />
 <rect x="114" y="200" width="1" height="9" rx="0" fill="#59616e" />
 <text x="126" y="208" font-size="7" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing=".8">CATALOGUE · 05 MOTIFS</text>
+<rect x="228" y="206.4" width="3" height="1.6" rx="0" fill="#b0112a" />
+<rect x="233" y="204.8" width="3" height="3.2" rx="0" fill="#b0112a" />
+<rect x="238" y="203.2" width="3" height="4.800000000000001" rx="0" fill="#b0112a" />
+<rect x="243" y="201.6" width="3" height="6.4" rx="0" fill="#b0112a" />
 <text x="318" y="208" font-size="7" fill="#59616e" font-weight="400" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing=".6">5.55N / 95.32E</text>
 <circle cx="306" cy="76" r="11" fill="none" stroke="#ff2e4d" stroke-width="1.2"/>
 <path d="M306 70L306 58" fill="none" stroke="#ff2e4d" stroke-width="1.2"/>
 <path d="M306 82L306 94" fill="none" stroke="#ff2e4d" stroke-width="1.2"/>
 <path d="M300 76L288 76" fill="none" stroke="#ff2e4d" stroke-width="1.2"/>
 <path d="M312 76L324 76" fill="none" stroke="#ff2e4d" stroke-width="1.2"/>
+<text transform="translate(321 198) rotate(-90)" font-size="5.4" fill="#b0112a" opacity=".8" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1.4">EVIDENCE // SEALED</text>
+<circle cx="334" cy="112" r="23" fill="none" stroke="#ff2e4d" stroke-width="1.6" stroke-dasharray="2 4" opacity=".8"/>
+<circle cx="334" cy="112" r="16" fill="#0b0d12" stroke="#b0112a" stroke-width="1"/>
+<text x="334" y="112" font-size="11" fill="#ff2e4d" font-weight="700" text-anchor="middle" font-family="Consolas,'Courier New',monospace" letter-spacing="1">02</text>
+<text x="334" y="122" font-size="4.4" fill="#59616e" text-anchor="middle" font-family="Consolas,'Courier New',monospace" letter-spacing="1">SEALED</text>
+<g transform="rotate(-7 228 187)"><rect x="142" y="178" width="172" height="18" fill="#ff2e4d" opacity=".92"/><text x="228" y="190" font-size="6.5" fill="#07080b" font-weight="700" text-anchor="middle" font-family="Consolas,'Courier New',monospace" letter-spacing="1.4">EVIDENCE // FIELD CAPTURE</text></g>
 <rect x="344" y="54" width="272" height="176" rx="2" fill="#0b0d12" stroke="#262c35" stroke-width="1"/>
 <path d="M356 54H344V66" fill="none" stroke="#b0112a" stroke-width="1.2"/>
 <path d="M604 54H616V66" fill="none" stroke="#b0112a" stroke-width="1.2"/>
 <path d="M356 230H344V218" fill="none" stroke="#b0112a" stroke-width="1.2"/>
 <path d="M604 230H616V218" fill="none" stroke="#b0112a" stroke-width="1.2"/>
+<rect x="347" y="84" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="92" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="100" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="108" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="116" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="124" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="132" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="140" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="148" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="156" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="164" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="172" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="180" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="188" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="196" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="204" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="212" width="2" height="1" rx="0" fill="#1b2028" />
+<rect x="347" y="220" width="2" height="1" rx="0" fill="#1b2028" />
 <rect x="344" y="54" width="272" height="20" rx="0" fill="#0e1016" />
 <text x="356" y="68" font-size="8.5" fill="#ff2e4d" font-weight="700" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">SUBJECT DOSSIER</text>
 <circle cx="600" cy="64" r="2.5" fill="#ff2e4d"/>
@@ -114,18 +244,47 @@
 <rect x="350" y="91" width="3" height="3" rx="0" fill="#b0112a" />
 <text x="360" y="94" font-size="7.8" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">CLASSIFICATION</text>
 <text x="360" y="105" font-size="11.2" fill="#edf0f5" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing=".3">COLLABORATIVE</text>
+<text x="604" y="94" font-size="5.5" fill="#3a414d" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">VERIFIED</text>
 <rect x="350" y="118" width="3" height="3" rx="0" fill="#b0112a" />
 <text x="360" y="121" font-size="7.8" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">OPERATIVE</text>
 <text x="360" y="132" font-size="11.2" fill="#edf0f5" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing=".3">TEAM BUILD</text>
+<text x="604" y="121" font-size="5.5" fill="#3a414d" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">ACTIVE</text>
 <rect x="350" y="145" width="3" height="3" rx="0" fill="#b0112a" />
 <text x="360" y="148" font-size="7.8" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">CORE STACK</text>
 <text x="360" y="159" font-size="11.2" fill="#edf0f5" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing=".3">PHP · MYSQL</text>
+<text x="604" y="148" font-size="5.5" fill="#3a414d" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">STABLE</text>
 <rect x="350" y="172" width="3" height="3" rx="0" fill="#b0112a" />
 <text x="360" y="175" font-size="7.8" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">MODULES</text>
 <text x="360" y="186" font-size="11.2" fill="#edf0f5" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing=".3">CATALOGUE + CART</text>
+<text x="604" y="175" font-size="5.5" fill="#3a414d" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">SYNCED</text>
 <rect x="350" y="199" width="3" height="3" rx="0" fill="#b0112a" />
 <text x="360" y="202" font-size="7.8" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">UPLINK</text>
 <text x="360" y="213" font-size="11.2" fill="#edf0f5" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing=".3">LIVE HOST</text>
+<text x="604" y="202" font-size="5.5" fill="#3a414d" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">ONLINE</text>
+<rect x="592" y="82" width="1" height="140" rx="0" fill="#1b2028" />
+<rect x="592" y="88" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="94" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="100" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="106" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="112" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="118" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="124" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="130" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="136" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="142" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="148" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="154" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="160" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="166" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="172" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="178" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="184" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="190" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="196" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="202" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="208" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="214" width="2" height="1" rx="0" fill="#262c35" />
+<rect x="592" y="220" width="2" height="1" rx="0" fill="#262c35" />
 <rect x="356" y="218" width="2" height="7" rx="0" fill="#59616e" />
 <rect x="359" y="218" width="1" height="7" rx="0" fill="#9098a6" />
 <rect x="361" y="218" width="1" height="7" rx="0" fill="#9098a6" />
@@ -154,31 +313,46 @@
 <text x="82.81" y="316.5" font-size="8.5" fill="#9098a6" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">MYSQL</text>
 <rect x="128.16" y="302" width="55.620000000000005" height="22" rx="3" fill="#0d0f14" stroke="#3a414d" stroke-width="1"/>
 <text x="140.16" y="316.5" font-size="8.5" fill="#9098a6" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">COLLAB</text>
+<rect x="190.78" y="302" width="39.81" height="22" rx="3" fill="#0d0f14" stroke="#3a414d" stroke-width="1"/>
+<text x="202.78" y="316.5" font-size="8.5" fill="#9098a6" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">WEB</text>
+<rect x="237.59" y="302" width="45.08" height="22" rx="3" fill="#0d0f14" stroke="#3a414d" stroke-width="1"/>
+<text x="249.59" y="316.5" font-size="8.5" fill="#9098a6" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">CART</text>
 <rect x="520" y="296" width="96" height="36" rx="2" fill="none" stroke="#ff2e4d" stroke-width="1.5"/>
 <text x="568" y="320" font-size="10.5" fill="#ff2e4d" font-weight="700" font-family="Consolas,'Courier New',monospace" text-anchor="middle" letter-spacing="1">OPEN ↗</text>
+<rect x="24" y="341" width="336" height="1" rx="0" fill="#262c35" />
+<rect x="24" y="338" width="4" height="4" rx="0" fill="#ff2e4d" />
+<text x="31" y="343" font-size="5.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">BUILD</text>
+<rect x="134" y="338" width="4" height="4" rx="0" fill="#ff2e4d" />
+<text x="141" y="343" font-size="5.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">TEST</text>
+<rect x="244" y="338" width="4" height="4" rx="0" fill="#ff2e4d" />
+<text x="251" y="343" font-size="5.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">LIVE</text>
+<path d="M360 341l7-3v6Z" fill="#b0112a"/>
+<text x="616" y="341" font-size="5.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">03/03</text>
 <text x="24" y="358" font-size="8" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.2">ARCHIVE INTEGRITY</text>
-<rect x="150" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="170" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="190" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="210" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="230" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="250" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="270" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="290" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="310" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="330" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="350" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="370" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="390" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="410" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="430" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="450" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="470" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="490" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="510" y="352" width="16" height="5" rx="0" fill="#b0112a" />
-<rect x="530" y="352" width="16" height="5" rx="0" fill="#3a414d" />
-<text x="616" y="358" font-size="8.5" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">NOMINAL</text>
+<rect x="150" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="170" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="190" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="210" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="230" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="250" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="270" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="290" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="310" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="330" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="350" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="370" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="390" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="410" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="430" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="450" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="470" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="490" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="510" y="351" width="16" height="6" rx="0" fill="#b0112a" />
+<rect x="530" y="351" width="16" height="6" rx="0" fill="#3a414d" />
+<text x="616" y="358" font-size="11" fill="#ff2e4d" font-weight="700" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">99.2%</text>
 <rect x="24" y="378" width="592" height="1" rx="0" fill="#262c35" />
 <text x="24" y="402" font-size="9" fill="#b0112a" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">STATUS // ACTIVE</text>
 <text x="616" y="402" font-size="9" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">CLEARANCE // PUBLIC</text>
+<text x="24" y="418" font-size="5.5" fill="#3a414d" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">PAGE 01 // 01</text>
+<text x="616" y="418" font-size="5.5" fill="#3a414d" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">FORMAT // DOSSIER-A</text>
 </svg>
