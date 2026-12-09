@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="430" viewBox="0 0 640 430" role="img" aria-label="Pintokria — Crimson Cyber mission file">
+<title>Pintokria — Crimson Cyber mission file</title>
+<defs><linearGradient id="mg" x2="1" y2="1"><stop stop-color="#0b0d12"/><stop offset="1" stop-color="#12060a"/></linearGradient></defs>
+<rect x="0" y="0" width="640" height="430" rx="0" fill="url(#mg)" />
+<rect x="0" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="32" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="64" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="96" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="128" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="160" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="192" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="224" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="256" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="288" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="320" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="352" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="384" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="416" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="448" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="480" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="512" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="544" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="576" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="608" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="640" y="0" width="1" height="430" rx="0" fill="#0d0f14" />
+<rect x="0" y="0" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="0" y="32" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="0" y="64" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="0" y="96" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="0" y="128" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="0" y="160" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="0" y="192" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="0" y="224" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="0" y="256" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="0" y="288" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="0" y="320" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="0" y="352" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="0" y="384" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="0" y="416" width="640" height="1" rx="0" fill="#0d0f14" />
+<rect x="1" y="1" width="638" height="428" rx="2" fill="none" stroke="#262c35" stroke-width="1.5"/>
+<path d="M23 1H1V23" fill="none" stroke="#ff2e4d" stroke-width="2"/>
+<path d="M617 1H639V23" fill="none" stroke="#ff2e4d" stroke-width="2"/>
+<path d="M23 429H1V407" fill="none" stroke="#ff2e4d" stroke-width="2"/>
+<path d="M617 429H639V407" fill="none" stroke="#ff2e4d" stroke-width="2"/>
+<rect x="1" y="1" width="638" height="34" rx="0" fill="#0d1016" />
+<text x="18" y="23" font-size="10" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">MISSION 02 // COLLABORATIVE</text>
+<text x="622" y="23" font-size="9" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">FILE: PINTOKRIA</text>
+<rect x="1" y="35" width="638" height="1" rx="0" fill="#262c35" />
+<g fill="none" stroke="#b0112a" stroke-width="1.5" opacity=".92" shape-rendering="geometricPrecision">
+<path d="M152 118h284l14 26H138Z" stroke="#ff2e4d" fill="#160a10"/>
+<path d="M152 118l8 26h-26l8-26Z" stroke="#3a414d" stroke-width="1"/>
+<path d="M192 118l8 26h-26l8-26Z" stroke="#3a414d" stroke-width="1"/>
+<path d="M232 118l8 26h-26l8-26Z" stroke="#3a414d" stroke-width="1"/>
+<path d="M272 118l8 26h-26l8-26Z" stroke="#3a414d" stroke-width="1"/>
+<path d="M312 118l8 26h-26l8-26Z" stroke="#3a414d" stroke-width="1"/>
+<path d="M352 118l8 26h-26l8-26Z" stroke="#3a414d" stroke-width="1"/>
+<path d="M392 118l8 26h-26l8-26Z" stroke="#3a414d" stroke-width="1"/>
+<rect x="160" y="144" width="268" height="118" stroke="#ff2e4d"/>
+<rect x="186" y="182" width="58" height="80" stroke="#3a414d"/>
+<path d="M196 182v-12h38v12" stroke="#3a414d"/>
+<rect x="272" y="190" width="54" height="72" stroke="#ff2e4d"/>
+<rect x="344" y="168" width="60" height="46" stroke="#3a414d"/>
+<path d="M352 182h44M352 194h44" stroke="#333a44"/>
+<path d="M292 118V88h96v30" stroke="#3a414d"/>
+<rect x="292" y="74" width="96" height="16" fill="#160a10" stroke="#ff2e4d"/>
+<text x="340" y="86" font-size="8" fill="#ff2e4d" font-weight="700" font-family="Consolas,'Courier New',monospace" text-anchor="middle" letter-spacing="1">PINTO · KRIA</text>
+<path d="M74 292l12-10 12 10-12 10Z" stroke="#ff2e4d" stroke-width="1.2"/>
+<path d="M92 292l12-10 12 10-12 10Z" stroke="#ff2e4d" stroke-width="1.2"/>
+<path d="M110 292l12-10 12 10-12 10Z" stroke="#ff2e4d" stroke-width="1.2"/>
+<path d="M520 92l24 24M544 92l-24 24" stroke="#ff2e4d"/>
+<circle cx="532" cy="104" r="24" stroke="#ff2e4d" stroke-width="1"/>
+<text x="42" y="66" font-size="7.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">ARCHIVE // MOTIF_05</text>
+</g>
+<rect x="24" y="250" width="592" height="1" rx="0" fill="#262c35" />
+<text x="26" y="290" font-size="27" fill="#edf0f5" font-weight="700" font-family="Consolas,'Courier New',monospace" letter-spacing="3">PINTOKRIA</text>
+<text x="26" y="312" font-size="9" fill="#9098a6" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">OBJECTIVE // PRESERVE CRAFT STORIES</text>
+<rect x="26" y="326" width="39.81" height="22" rx="3" fill="#0d0f14" stroke="#3a414d" stroke-width="1"/>
+<text x="38" y="340.5" font-size="8.5" fill="#9098a6" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">PHP</text>
+<rect x="73.81" y="326" width="50.35" height="22" rx="3" fill="#0d0f14" stroke="#3a414d" stroke-width="1"/>
+<text x="85.81" y="340.5" font-size="8.5" fill="#9098a6" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">MYSQL</text>
+<rect x="132.16" y="326" width="55.620000000000005" height="22" rx="3" fill="#0d0f14" stroke="#3a414d" stroke-width="1"/>
+<text x="144.16" y="340.5" font-size="8.5" fill="#9098a6" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">COLLAB</text>
+<rect x="520" y="320" width="92" height="40" rx="2" fill="none" stroke="#ff2e4d" stroke-width="1.5"/>
+<text x="566" y="345" font-size="11" fill="#ff2e4d" font-weight="700" font-family="Consolas,'Courier New',monospace" text-anchor="middle" letter-spacing="1">OPEN ↗</text>
+<rect x="24" y="384" width="592" height="1" rx="0" fill="#262c35" />
+<text x="26" y="404" font-size="8.5" fill="#b0112a" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">STATUS // ACTIVE</text>
+<text x="616" y="404" font-size="8.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">CLEARANCE // PUBLIC</text>
+</svg>

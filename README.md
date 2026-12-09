@@ -1,98 +1,105 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="AlsyaArscPtr — Information Technology student. A pink pixel-art night with a crescent moon, clouds, and a girl in a hijab working on her laptop." width="100%" />
+  <img src="./assets/cyber-banner.jpg" alt="Crimson Cyber personnel file for AlsyaArscPtr — Information Technology student at Ar-Raniry State Islamic University" width="100%" />
 </p>
 
 <p align="center">
-  <img src="./assets/identity.svg" alt="IT Student · Ar-Raniry State Islamic University · Learn. Create. Grow." width="720" />
+  <img src="./assets/cyber-status.svg" alt="System online — IT student, UIN Ar-Raniry — open to collaboration" width="760" />
 </p>
 
 <p align="center">
-  <a href="https://www.instagram.com/alsyaarscptr/"><img src="./assets/instagram.svg" alt="Instagram — @alsyaarscptr" height="34" /></a>
-  <a href="https://www.linkedin.com/in/alsya-arisca-putri-4769353b5/"><img src="./assets/linkedin.svg" alt="Connect with Alsya on LinkedIn" height="34" /></a>
-  <a href="https://github.com/alsyaarscptr?tab=repositories"><img src="./assets/github.svg" alt="Explore my GitHub repositories" height="34" /></a>
+  <a href="https://www.instagram.com/alsyaarscptr/"><img src="./assets/cyber-instagram.svg" alt="Instagram — @alsyaarscptr" height="34" /></a>
+  <a href="https://www.linkedin.com/in/alsya-arisca-putri-4769353b5/"><img src="./assets/cyber-linkedin.svg" alt="Connect with Alsya on LinkedIn" height="34" /></a>
+  <a href="https://github.com/alsyaarscptr?tab=repositories"><img src="./assets/cyber-github.svg" alt="Explore my GitHub repositories" height="34" /></a>
 </p>
 
----
+<p align="center">
+  <img src="./assets/cyber-divider.svg" alt="Reticle and butterfly divider" width="100%" />
+</p>
 
-## ✦ About Me
+## ▮ OPERATOR DOSSIER
 
-Hi, I'm **AlsyaArscPtr**, an **Information Technology student** at **Ar-Raniry State Islamic University**.
+**SUBJECT:** AlsyaArscPtr · **ROLE:** Information Technology student, Ar-Raniry State Islamic University · **DIRECTIVE:** learn by building.
 
-This is my little corner of GitHub, where I share projects and document what I'm learning. I'm exploring **web development**, **UI/UX fundamentals**, and how to connect thoughtful interfaces with the data behind them.
+This file records work in progress: web projects, coursework experiments, and the occasional late-night fix. The crimson look is a personal tribute to spy-horror fiction — everything inside is a real student archive.
 
-- **Currently learning:** building web applications, from interface to database.
-- **On this profile:** a photo journal and a collaborative project celebrating Indonesian crafts.
-- **One step at a time:** learn something, build something, make it a little better.
+- **STATUS** — active; learning in public, one commit at a time.
+- **FOCUS** — web development, UI/UX fundamentals, and wiring interfaces to the data behind them.
+- **PROTOCOL** — build small, document the changes, refine the next iteration.
+- **ON FILE** — Palca Journal (solo mission) and PintoKria (team mission).
 
-## ⌘ Tech I'm Working With
+## ▮ TECH ARSENAL
 
-Technologies used across the projects below, and tools I'm continuing to learn.
+Modules currently equipped, plus tools carried from project to project.
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/tech-stack-mobile.svg" />
-    <img src="./assets/tech-stack.svg" alt="TypeScript, JavaScript, React, Next.js, PHP, MySQL, HTML, and CSS" width="100%" />
+    <source media="(max-width: 600px)" srcset="./assets/cyber-arsenal-mobile.svg" />
+    <img src="./assets/cyber-arsenal.svg" alt="Tech arsenal: TypeScript, JavaScript, React, Next.js, PHP, MySQL, HTML, and CSS" width="100%" />
   </picture>
 </p>
 
-**Also in my projects:** Prisma · Cloudinary · GitHub
+**SUPPORT UNITS:** Prisma · Cloudinary · GitHub
 
-## ♡ Featured Projects
+## ▮ MISSION ARCHIVE
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/alsyaarscptr/palca-journal"><img src="./assets/project-palca.svg" alt="Palca Journal — a photo journal with an interactive calendar" width="100%" /></a>
+<a href="https://github.com/alsyaarscptr/palca-journal"><img src="./assets/cyber-project-palca.svg" alt="Palca Journal mission file — a photo journal with an interactive calendar" width="100%" /></a>
 
-### Palca Journal
-
-A daily photo journal for keeping little moments, pairing photos with notes in an interactive calendar.
+A daily photo journal: one photo, one note, kept in an interactive calendar.
 
 **Built with:** Next.js · React · TypeScript · Prisma · MySQL · Cloudinary
 
-[View repository ↗](https://github.com/alsyaarscptr/palca-journal) · [Visit website ↗](https://palca-journal.vercel.app)
+[Open repository ↗](https://github.com/alsyaarscptr/palca-journal) · [Live site ↗](https://palca-journal.vercel.app)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://pintokria.infinityfreeapp.com/"><img src="./assets/project-pintokria.svg" alt="PintoKria — a collaborative web project about Indonesian traditional crafts" width="100%" /></a>
+<a href="https://pintokria.infinityfreeapp.com/"><img src="./assets/cyber-project-pintokria.svg" alt="PintoKria mission file — a collaborative platform for Indonesian crafts" width="100%" /></a>
 
-### PintoKria
+**Collaborative project.** A platform for Indonesian crafts — collections, motif stories, artisan profiles, and a shopping cart.
 
-**Collaborative project.** A web platform showcasing Indonesian crafts, the stories behind their motifs, and local artisans.
+**Team mission. Features:** catalogue · cultural archive · artisan directory · cart
 
-**Project features:** craft collections · cultural stories · artisan profiles · shopping cart
-
-[Explore the website ↗](https://pintokria.infinityfreeapp.com/)
+[Open live site ↗](https://pintokria.infinityfreeapp.com/)
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>A closer look at the projects</b></summary>
+<summary><b>▸ DEBRIEF // FIELD NOTES</b></summary>
 
 ### Palca Journal
 
 - Save a photo and a short note for a day.
 - Browse memories through a calendar.
-- Revisit and manage journal entries.
+- Revisit, edit, and manage journal entries.
 
-### PintoKria · Team Project
+### PintoKria · Team Mission
 
 - Explore craft collections by category and region.
 - Read the cultural meaning behind traditional motifs.
 - Discover artisan profiles and browse products.
 
-PintoKria was created as a group project; credit belongs to the team.
+PintoKria was built as a group project; credit belongs to the whole team.
 
 </details>
 
-## ↗ Let's Connect
+<p align="center">
+  <img src="./assets/cyber-surveillance.jpg" alt="Recovered safehouse surveillance still — subject partially visible in a dim room" width="100%" />
+</p>
 
-Find me on [Instagram](https://www.instagram.com/alsyaarscptr/) or [LinkedIn](https://www.linkedin.com/in/alsya-arisca-putri-4769353b5/). I'm happy to connect, exchange ideas, and learn together.
+## ▮ SECURE CHANNEL
+
+Open a line on [Instagram](https://www.instagram.com/alsyaarscptr/) or [LinkedIn](https://www.linkedin.com/in/alsya-arisca-putri-4769353b5/). Field notes and project logs live in the repositories above.
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="Small steps, meaningful things. Thanks for visiting." width="100%" />
+  <img src="./assets/cyber-footer.svg" alt="End of file — transmission complete" width="100%" />
+</p>
+
+<p align="center">
+  <sub>Unofficial fan-made profile design · Ada Wong &amp; Resident Evil © Capcom · Not affiliated</sub>
 </p>
