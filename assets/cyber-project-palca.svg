@@ -46,46 +46,145 @@
 <text x="18" y="23" font-size="10" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">MISSION 01 // PERSONAL ARCHIVE</text>
 <text x="622" y="23" font-size="9" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">FILE: PALCA-JOURNAL</text>
 <rect x="1" y="35" width="638" height="1" rx="0" fill="#262c35" />
-<g fill="none" stroke="#b0112a" stroke-width="1.5" opacity=".92" shape-rendering="geometricPrecision">
-<rect x="42" y="78" width="196" height="146" stroke="#3a414d"/>
-<rect x="42" y="78" width="196" height="24" stroke="#3a414d"/>
-<rect x="50" y="112" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="86" y="112" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="122" y="112" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="158" y="112" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="194" y="112" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="50" y="146" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="86" y="146" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="122" y="146" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="158" y="146" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="194" y="146" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="50" y="180" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="86" y="180" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="122" y="180" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="158" y="180" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="194" y="180" width="30" height="28" stroke="#333a44" stroke-width="1"/>
-<rect x="158" y="146" width="30" height="28" fill="#ff2e4d" stroke="#ff2e4d"/>
-<g transform="rotate(-7 420 190)"><rect x="352" y="150" width="132" height="92" fill="#160a10" stroke="#ff2e4d"/>
-<path d="M360 232l30-38 20 22 14-15 26 31Z" stroke="#b0112a"/>
-<circle cx="458" cy="170" r="7" stroke="#ff2e4d"/></g>
-<path d="M246 200q28 10 50 4" stroke="#ff2e4d" stroke-width="1.2" stroke-dasharray="4 5"/>
-<path d="M296 204l-6 -6 2 8 -7 3Z" fill="#ff2e4d" stroke="none"/>
-<path d="M520 96l26 26M546 96l-26 26" stroke="#ff2e4d"/>
-<circle cx="533" cy="109" r="26" stroke="#ff2e4d" stroke-width="1"/>
-<text x="42" y="66" font-size="7.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">GRID // MEMORY_ARCHIVE</text>
+<g fill="none" stroke="#b0112a" stroke-width="1.4" opacity=".95" shape-rendering="geometricPrecision">
+<rect x="24" y="54" width="304" height="176" rx="2" fill="none" stroke="#262c35" stroke-width="1"/>
+<rect x="40" y="74" width="136" height="18" stroke="#3a414d"/>
+<path d="M44 88h40M44 92h24" stroke="#333a44" stroke-width="1"/>
+<rect x="40" y="96" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="68" y="96" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="96" y="96" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="124" y="96" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="152" y="96" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="40" y="124" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="68" y="124" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="96" y="124" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="124" y="124" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="152" y="124" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="40" y="152" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="68" y="152" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="96" y="152" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="124" y="152" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="152" y="152" width="24" height="24" stroke="#333a44" stroke-width="1"/>
+<rect x="124" y="124" width="24" height="24" fill="#ff2e4d" stroke="#ff2e4d"/>
+<g transform="rotate(-6 248 144)"><rect x="194" y="110" width="104" height="68" fill="#160a10" stroke="#ff2e4d"/>
+<path d="M202 172l22-28 14 16 10-10 22 22Z" stroke="#b0112a"/>
+<circle cx="282" cy="124" r="5" stroke="#ff2e4d"/></g>
+<path d="M178 138h14" stroke="#ff2e4d" stroke-width="1.1" stroke-dasharray="3 4"/>
+<path d="M192 138l-7-4v8Z" fill="#ff2e4d" stroke="none"/>
+<text x="40" y="68" font-size="7" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.2">GRID // MEMORY_ARCHIVE</text>
 </g>
-<rect x="24" y="250" width="592" height="1" rx="0" fill="#262c35" />
-<text x="26" y="290" font-size="27" fill="#edf0f5" font-weight="700" font-family="Consolas,'Courier New',monospace" letter-spacing="3">PALCA JOURNAL</text>
-<text x="26" y="312" font-size="9" fill="#9098a6" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">OBJECTIVE // KEEP LITTLE MOMENTS</text>
-<rect x="26" y="326" width="60.89" height="22" rx="3" fill="#0d0f14" stroke="#3a414d" stroke-width="1"/>
-<text x="38" y="340.5" font-size="8.5" fill="#9098a6" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">NEXT.JS</text>
-<rect x="94.89" y="326" width="55.620000000000005" height="22" rx="3" fill="#0d0f14" stroke="#3a414d" stroke-width="1"/>
-<text x="106.89" y="340.5" font-size="8.5" fill="#9098a6" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">PRISMA</text>
-<rect x="158.51" y="326" width="50.35" height="22" rx="3" fill="#0d0f14" stroke="#3a414d" stroke-width="1"/>
-<text x="170.51" y="340.5" font-size="8.5" fill="#9098a6" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">MYSQL</text>
-<rect x="520" y="320" width="92" height="40" rx="2" fill="none" stroke="#ff2e4d" stroke-width="1.5"/>
-<text x="566" y="345" font-size="11" fill="#ff2e4d" font-weight="700" font-family="Consolas,'Courier New',monospace" text-anchor="middle" letter-spacing="1">OPEN ↗</text>
-<rect x="24" y="384" width="592" height="1" rx="0" fill="#262c35" />
-<text x="26" y="404" font-size="8.5" fill="#b0112a" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">STATUS // ACTIVE</text>
-<text x="616" y="404" font-size="8.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">CLEARANCE // PUBLIC</text>
+<path d="M36 54H24V66" fill="none" stroke="#ff2e4d" stroke-width="1.5"/>
+<path d="M316 54H328V66" fill="none" stroke="#ff2e4d" stroke-width="1.5"/>
+<path d="M36 230H24V218" fill="none" stroke="#ff2e4d" stroke-width="1.5"/>
+<path d="M316 230H328V218" fill="none" stroke="#ff2e4d" stroke-width="1.5"/>
+<rect x="40" y="200" width="2" height="9" rx="0" fill="#59616e" />
+<rect x="43" y="200" width="1" height="9" rx="0" fill="#9098a6" />
+<rect x="45" y="200" width="1" height="9" rx="0" fill="#9098a6" />
+<rect x="48" y="200" width="3" height="9" rx="0" fill="#59616e" />
+<rect x="52" y="200" width="2" height="9" rx="0" fill="#59616e" />
+<rect x="56" y="200" width="1" height="9" rx="0" fill="#59616e" />
+<rect x="59" y="200" width="3" height="9" rx="0" fill="#9098a6" />
+<rect x="63" y="200" width="3" height="9" rx="0" fill="#9098a6" />
+<rect x="67" y="200" width="2" height="9" rx="0" fill="#9098a6" />
+<rect x="70" y="200" width="1" height="9" rx="0" fill="#59616e" />
+<rect x="72" y="200" width="1" height="9" rx="0" fill="#9098a6" />
+<rect x="74" y="200" width="3" height="9" rx="0" fill="#59616e" />
+<rect x="78" y="200" width="3" height="9" rx="0" fill="#59616e" />
+<rect x="82" y="200" width="3" height="9" rx="0" fill="#9098a6" />
+<rect x="86" y="200" width="3" height="9" rx="0" fill="#9098a6" />
+<rect x="90" y="200" width="3" height="9" rx="0" fill="#9098a6" />
+<rect x="95" y="200" width="2" height="9" rx="0" fill="#59616e" />
+<rect x="99" y="200" width="1" height="9" rx="0" fill="#9098a6" />
+<rect x="101" y="200" width="1" height="9" rx="0" fill="#9098a6" />
+<rect x="103" y="200" width="3" height="9" rx="0" fill="#9098a6" />
+<rect x="108" y="200" width="2" height="9" rx="0" fill="#9098a6" />
+<rect x="112" y="200" width="1" height="9" rx="0" fill="#9098a6" />
+<rect x="114" y="200" width="1" height="9" rx="0" fill="#59616e" />
+<text x="126" y="208" font-size="7" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing=".8">IMG_0421 · SESSION 04</text>
+<text x="318" y="208" font-size="7" fill="#59616e" font-weight="400" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing=".6">5.55N / 95.32E</text>
+<circle cx="306" cy="76" r="11" fill="none" stroke="#ff2e4d" stroke-width="1.2"/>
+<path d="M306 70L306 58" fill="none" stroke="#ff2e4d" stroke-width="1.2"/>
+<path d="M306 82L306 94" fill="none" stroke="#ff2e4d" stroke-width="1.2"/>
+<path d="M300 76L288 76" fill="none" stroke="#ff2e4d" stroke-width="1.2"/>
+<path d="M312 76L324 76" fill="none" stroke="#ff2e4d" stroke-width="1.2"/>
+<rect x="344" y="54" width="272" height="176" rx="2" fill="#0b0d12" stroke="#262c35" stroke-width="1"/>
+<path d="M356 54H344V66" fill="none" stroke="#b0112a" stroke-width="1.2"/>
+<path d="M604 54H616V66" fill="none" stroke="#b0112a" stroke-width="1.2"/>
+<path d="M356 230H344V218" fill="none" stroke="#b0112a" stroke-width="1.2"/>
+<path d="M604 230H616V218" fill="none" stroke="#b0112a" stroke-width="1.2"/>
+<rect x="344" y="54" width="272" height="20" rx="0" fill="#0e1016" />
+<text x="356" y="68" font-size="8.5" fill="#ff2e4d" font-weight="700" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">SUBJECT DOSSIER</text>
+<circle cx="600" cy="64" r="2.5" fill="#ff2e4d"/>
+<text x="608" y="68" font-size="7.5" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">READOUT</text>
+<rect x="344" y="74" width="272" height="1" rx="0" fill="#262c35" />
+<rect x="350" y="91" width="3" height="3" rx="0" fill="#b0112a" />
+<text x="360" y="94" font-size="7.8" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">CLASSIFICATION</text>
+<text x="360" y="105" font-size="11.2" fill="#edf0f5" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing=".3">PERSONAL ARCHIVE</text>
+<rect x="350" y="118" width="3" height="3" rx="0" fill="#b0112a" />
+<text x="360" y="121" font-size="7.8" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">OPERATIVE</text>
+<text x="360" y="132" font-size="11.2" fill="#edf0f5" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing=".3">SOLO BUILD</text>
+<rect x="350" y="145" width="3" height="3" rx="0" fill="#b0112a" />
+<text x="360" y="148" font-size="7.8" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">CORE STACK</text>
+<text x="360" y="159" font-size="11.2" fill="#edf0f5" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing=".3">NEXT.JS · PRISMA</text>
+<rect x="350" y="172" width="3" height="3" rx="0" fill="#b0112a" />
+<text x="360" y="175" font-size="7.8" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">ASSETS</text>
+<text x="360" y="186" font-size="11.2" fill="#edf0f5" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing=".3">CLOUDINARY</text>
+<rect x="350" y="199" width="3" height="3" rx="0" fill="#b0112a" />
+<text x="360" y="202" font-size="7.8" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1">UPLINK</text>
+<text x="360" y="213" font-size="11.2" fill="#edf0f5" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing=".3">VERCEL</text>
+<rect x="356" y="218" width="2" height="7" rx="0" fill="#59616e" />
+<rect x="359" y="218" width="1" height="7" rx="0" fill="#9098a6" />
+<rect x="361" y="218" width="1" height="7" rx="0" fill="#9098a6" />
+<rect x="364" y="218" width="3" height="7" rx="0" fill="#59616e" />
+<rect x="368" y="218" width="2" height="7" rx="0" fill="#59616e" />
+<rect x="372" y="218" width="1" height="7" rx="0" fill="#59616e" />
+<rect x="375" y="218" width="3" height="7" rx="0" fill="#9098a6" />
+<rect x="379" y="218" width="3" height="7" rx="0" fill="#9098a6" />
+<rect x="383" y="218" width="2" height="7" rx="0" fill="#9098a6" />
+<rect x="386" y="218" width="1" height="7" rx="0" fill="#59616e" />
+<rect x="388" y="218" width="1" height="7" rx="0" fill="#9098a6" />
+<rect x="390" y="218" width="3" height="7" rx="0" fill="#59616e" />
+<rect x="394" y="218" width="3" height="7" rx="0" fill="#59616e" />
+<rect x="398" y="218" width="3" height="7" rx="0" fill="#9098a6" />
+<rect x="402" y="218" width="3" height="7" rx="0" fill="#9098a6" />
+<rect x="406" y="218" width="3" height="7" rx="0" fill="#9098a6" />
+<rect x="411" y="218" width="2" height="7" rx="0" fill="#59616e" />
+<rect x="415" y="218" width="1" height="7" rx="0" fill="#9098a6" />
+<rect x="417" y="218" width="1" height="7" rx="0" fill="#9098a6" />
+<rect x="24" y="242" width="592" height="1" rx="0" fill="#262c35" />
+<text x="24" y="272" font-size="26" fill="#edf0f5" font-weight="700" font-family="Consolas,'Courier New',monospace" letter-spacing="3">PALCA JOURNAL</text>
+<text x="24" y="292" font-size="9" fill="#9098a6" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.5">OBJECTIVE // KEEP LITTLE MOMENTS</text>
+<rect x="24" y="302" width="60.89" height="22" rx="3" fill="#0d0f14" stroke="#3a414d" stroke-width="1"/>
+<text x="36" y="316.5" font-size="8.5" fill="#9098a6" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">NEXT.JS</text>
+<rect x="91.89" y="302" width="55.620000000000005" height="22" rx="3" fill="#0d0f14" stroke="#3a414d" stroke-width="1"/>
+<text x="103.89" y="316.5" font-size="8.5" fill="#9098a6" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">PRISMA</text>
+<rect x="154.51" y="302" width="50.35" height="22" rx="3" fill="#0d0f14" stroke="#3a414d" stroke-width="1"/>
+<text x="166.51" y="316.5" font-size="8.5" fill="#9098a6" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">MYSQL</text>
+<rect x="520" y="296" width="96" height="36" rx="2" fill="none" stroke="#ff2e4d" stroke-width="1.5"/>
+<text x="568" y="320" font-size="10.5" fill="#ff2e4d" font-weight="700" font-family="Consolas,'Courier New',monospace" text-anchor="middle" letter-spacing="1">OPEN ↗</text>
+<text x="24" y="358" font-size="8" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" letter-spacing="1.2">ARCHIVE INTEGRITY</text>
+<rect x="150" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="170" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="190" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="210" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="230" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="250" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="270" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="290" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="310" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="330" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="350" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="370" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="390" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="410" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="430" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="450" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="470" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="490" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="510" y="352" width="16" height="5" rx="0" fill="#b0112a" />
+<rect x="530" y="352" width="16" height="5" rx="0" fill="#3a414d" />
+<text x="616" y="358" font-size="8.5" fill="#ff2e4d" font-weight="600" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">NOMINAL</text>
+<rect x="24" y="378" width="592" height="1" rx="0" fill="#262c35" />
+<text x="24" y="402" font-size="9" fill="#b0112a" font-weight="600" font-family="Consolas,'Courier New',monospace" letter-spacing="1">STATUS // ACTIVE</text>
+<text x="616" y="402" font-size="9" fill="#59616e" font-weight="500" font-family="Consolas,'Courier New',monospace" text-anchor="end" letter-spacing="1">CLEARANCE // PUBLIC</text>
 </svg>
